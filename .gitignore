@@ -1,0 +1,35 @@
+# Only release sources and documentation are tracked by default.
+*
+!*/
+!/.gitignore
+!/README.md
+!/RIGHTS.md
+!/THIRD_PARTY.md
+!/LICENSE
+!/LICENSE.txt
+!/CITATION.cff
+!/.zenodo.json
+!/SHA256SUMS
+!/input-hashes.json
+!/requirements*.txt
+!/docs/*.md
+!/docs/environments.json
+!/notices/*-MIT.txt
+!/experiment/*.py
+!/experiment/source/**/*.py
+!/experiment/comparators/**/*.py
+!/experiment/parameters.json
+
+# Local datasets, models, generated evidence and environments
+**/inputs/
+**/output/
+**/out/
+**/gpu/
+**/libmine/
+**/__pycache__/
+**/.venv/
+**/.env*
+**/.DS_Store
+**/.pytest_cache/
+**/.idea/
+**/.vscode/

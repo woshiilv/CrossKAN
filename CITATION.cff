@@ -1,0 +1,15 @@
+cff-version: "1.2.0"
+message: "If you use CrossKAN in your research, please cite this software."
+title: "CrossKAN for multi-energy load forecasting"
+type: software
+version: "1.0.0-rc2"
+authors:
+  - given-names: "Jianning"
+    family-names: "Yan"
+    website: "https://github.com/woshiilv"
+  - given-names: "Zihao"
+    family-names: "Lv"
+    website: "https://github.com/Remus-cloud"
+  - given-names: "Fuzhao"
+    family-names: "Hou"
+    website: "https://github.com/HFZ-1423"

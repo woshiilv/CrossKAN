@@ -1,0 +1,34 @@
+{
+  "baseline_environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "openpyxl": "3.1.5",
+    "pandas": "3.1.2",
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "shap": "0.54.1"
+  },
+  "cli_environment": {
+    "einops": "0.8.2",
+    "mealpy": "3.0.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "porcupy": "0.2.0",
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130"
+  },
+  "gpu_environment": {
+    "einops": "0.8.2",
+    "mealpy": "3.0.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "porcupy": "0.2.0",
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.1+cu130"
+  }
+}

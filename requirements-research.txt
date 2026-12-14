@@ -1,0 +1,12 @@
+-r requirements.txt
+matplotlib==3.11.2
+shap==0.54.1
+einops==0.8.2
+sympy==1.14.0
+PyWavelets==1.10.0
+opfunu==1.0.4
+tqdm==4.70.1
+setuptools==80.10.2
+requests==2.34.2
+tabulate==0.10.0
+openpyxl==3.1.5
